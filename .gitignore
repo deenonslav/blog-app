@@ -1,0 +1,4 @@
+server/node_modules
+server/blog.db
+client/node_modules
+client/build
